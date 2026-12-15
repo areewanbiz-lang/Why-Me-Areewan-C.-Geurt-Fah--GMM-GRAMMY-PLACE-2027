@@ -488,7 +488,7 @@ button.pill{border:0;cursor:pointer;font-family:var(--f-body);transition:opacity
         <button type="button" class="vtab" role="tab" id="tabSheet" data-view="sheet" aria-selected="true"><span class="vdot"></span>Executive Sheet</button>
         <button type="button" class="vtab" role="tab" id="tabMindmap" data-view="mindmap" aria-selected="false">Capability Mind Map</button>
         <button type="button" class="vtab" role="tab" id="tabSimulator" data-view="simulator" aria-selected="false">2027 Value Simulator</button>
-        <button type="button" class="vtab" role="tab" id="tabVisuals" data-view="visuals" aria-selected="false">Visual Diagrams</button>
+        <button type="button" class="vtab" role="tab" id="tabVisuals" data-view="visuals" aria-selected="false">Strategic Frameworks &amp; Governance</button>
       </div>
     </div>
     <div class="topbar-right">
@@ -699,7 +699,7 @@ button.pill{border:0;cursor:pointer;font-family:var(--f-body);transition:opacity
           <h2>From Capability To Commercial Execution</h2>
           <p>Full-width executive boards translating the Three Growth Engines above into concrete GMM Grammy Place initiatives (click any board for fullscreen zoom).</p>
         </div>
-        <a class="ev-cta" href="https://drive.google.com/drive/folders/11RxfIRLmIcDW_6PMrjgQIyng0yfQGlI7" target="_blank" rel="noopener noreferrer" style="text-decoration:none">Open Full-Res 10-Visual Print Pack (Drive) &#8599;</a>
+        <a class="ev-cta" href="https://drive.google.com/drive/folders/11RxfIRLmIcDW_6PMrjgQIyng0yfQGlI7" target="_blank" rel="noopener noreferrer" style="text-decoration:none">Open Executive Visual Portfolio (10 Exhibits) &#8599;</a>
       </div>
       <div class="ev-grid" id="execVisualGrid"></div>
     </section>
@@ -937,12 +937,12 @@ button.pill{border:0;cursor:pointer;font-family:var(--f-body);transition:opacity
   <div id="view-visuals" class="view-panel" role="tabpanel" aria-labelledby="tabVisuals" hidden>
     <div class="subnav">
       <div class="subtabs" role="tablist" aria-label="Visual diagram sections">
-        <button type="button" class="stab" role="tab" data-sub="interactive" aria-selected="true">Interactive SVG Diagrams (3)</button>
-        <button type="button" class="stab" role="tab" data-sub="governance" aria-selected="false">30-Day Audit, SLA &amp; SOP Governance</button>
+        <button type="button" class="stab" role="tab" data-sub="interactive" aria-selected="true">Interactive Strategic Frameworks</button>
+        <button type="button" class="stab" role="tab" data-sub="governance" aria-selected="false">30-Day Audit &amp; Operational Governance</button>
       </div>
       <div class="topbar-right">
-        <a class="tbtn gold-accent" href="https://drive.google.com/drive/folders/11RxfIRLmIcDW_6PMrjgQIyng0yfQGlI7" target="_blank" rel="noopener noreferrer" style="text-decoration:none">Full-Res 10-Visual Print Pack (Drive) &#8599;</a>
-        <button type="button" class="tbtn" id="btnBoardTone" hidden aria-pressed="false">Board Style: Auto-Theme</button>
+        <a class="tbtn gold-accent" href="https://drive.google.com/drive/folders/11RxfIRLmIcDW_6PMrjgQIyng0yfQGlI7" target="_blank" rel="noopener noreferrer" style="text-decoration:none">Executive Visual Portfolio (10 Exhibits) &#8599;</a>
+        <button type="button" class="tbtn" id="btnBoardTone" hidden aria-pressed="false">Display Theme: Auto</button>
       </div>
     </div>
 
@@ -2034,7 +2034,7 @@ button.pill{border:0;cursor:pointer;font-family:var(--f-body);transition:opacity
 
   btnBoardTone.addEventListener('click', function(){
     boardTonePref = boardTonePref === 'auto' ? 'dark' : (boardTonePref === 'dark' ? 'light' : 'auto');
-    btnBoardTone.textContent = boardTonePref === 'auto' ? 'Board Style: Auto-Theme' : (boardTonePref === 'dark' ? 'Board Style: Jewel Dark' : 'Board Style: Clean Light');
+    btnBoardTone.textContent = boardTonePref === 'auto' ? 'Display Theme: Auto' : (boardTonePref === 'dark' ? 'Display Theme: Dark' : 'Display Theme: Light');
     btnBoardTone.setAttribute('aria-pressed', String(boardTonePref !== 'auto'));
     renderBoards();
     if(!lb.hidden) openLightbox(lbIndex);
@@ -2043,7 +2043,7 @@ button.pill{border:0;cursor:pointer;font-family:var(--f-body);transition:opacity
   document.getElementById('lbNext').addEventListener('click', function(){ openLightbox(lbIndex + 1); });
   document.getElementById('lbTone').addEventListener('click', function(){
     boardTonePref = useDarkBoard() ? 'light' : 'dark';
-    btnBoardTone.textContent = boardTonePref === 'dark' ? 'Board Style: Jewel Dark' : 'Board Style: Clean Light';
+    btnBoardTone.textContent = boardTonePref === 'dark' ? 'Display Theme: Dark' : 'Display Theme: Light';
     btnBoardTone.setAttribute('aria-pressed', 'true');
     renderBoards();
     openLightbox(lbIndex);
